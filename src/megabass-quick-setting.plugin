@@ -1,0 +1,7 @@
+[Plugin]
+Id=megabass-quick-setting
+Name=Mega Bass
+Types=quick-setting;
+Comment=More deep bass in the headphones
+Plugin=/usr/lib/phosh/plugins/libphosh-plugin-megabass-quick-setting.so
+Icon=audio-headphones

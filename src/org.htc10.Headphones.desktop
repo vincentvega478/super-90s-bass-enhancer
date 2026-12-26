@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Headphones
+Comment=Sound enhancers and bass control for the headphones
+Exec=/usr/local/bin/htc10-headphones
+Icon=/usr/local/share/htc10/headphones.png
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=bass;mega bass;xbs;t-bass;super bass;trubass;bbe;srs;wow;sound;headphones;
+StartupNotify=true
+StartupWMClass=org.htc10.Headphones
+X-Purism-FormFactor=Workstation;Mobile;
