@@ -86,4 +86,10 @@ On the HTC 10 the filter sits in the sound card's ALSA UCM profile instead, so e
 
 This is a fan project. It is not made, licensed or approved by Sony, Panasonic, Aiwa, SRS Labs, BBE Sound or whoever owns those names today. The names and logos belong to their owners and are here only to remember the originals. None of the filters is a maker's own circuit or code; the tables above say what each one is based on.
 
-No licence has been chosen yet.
+## Licence
+
+The code is free software: you may use, change and share it under the GNU General Public License, version 3 or (at your option) any later version. If you share a changed version, its source has to stay open too. It comes without any warranty. The full text is in [LICENSE](LICENSE).
+
+Copyright (C) 2026 vincentvega478
+
+The licence does **not** cover the badge pictures with their brand names and logos: `src/*.webp`, the pictures made from them in `src/badges/651`, `src/badges/1211` and `src/badges/1610`, and the screenshots in `pictures/`.
